@@ -1,0 +1,30 @@
+# Livarix Independent Guide
+
+> Independent, affiliate-funded information site about Livarix, a dietary supplement for liver wellness. Not the manufacturer or seller. Facts checked 1 December 2026.
+
+## Key facts
+- Capsule form; 2 capsules daily with water, preferably in the morning with food; 60 capsules per bottle (30-day supply).
+- No allergen statement published; vendor states non-GMO and stimulant-free.
+- Sold online through the official website.
+- Refunds within 60 days; all bottles returned (even empty) with the included form; return postage paid by the buyer.
+- No clinical trial of the finished product was found.
+- The site lists ingredient amounts, but no Supplement Facts label image is published.
+- Label lines (per serving): Turmeric Powder (root) 300 mg; Beet Root Powder 200 mg; Dandelion Powder (leaf) 100 mg; Artichoke Extract (5% cynarin) 50 mg; Ginger Powder (root) 50 mg; Milk Thistle Powder 50 mg; Alfalfa Powder (leaf) 20 mg; L-Cysteine HCl 10 mg
+- Prices per order page: 2 Bottles $79/bottle, total $158 (shipping), 6 Bottles $49/bottle, total $294 (Free US shipping + 3 free bonus books), 3 Bottles $69/bottle, total $207 (shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://livarix-supplement.vercel.app/): overview and product information
+- [Benefits](https://livarix-supplement.vercel.app/#benefits)
+- [How It Works](https://livarix-supplement.vercel.app/#how-it-works)
+- [Ingredients](https://livarix-supplement.vercel.app/#ingredients)
+- [Pricing](https://livarix-supplement.vercel.app/#pricing)
+- [FAQ](https://livarix-supplement.vercel.app/#faqs)
+- [Sources](https://livarix-supplement.vercel.app/#sources): educational resources
+- [Privacy Policy](https://livarix-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://livarix-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://livarix-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://livarix-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://livarix-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://livarix-supplement.vercel.app/refund-policy/)
